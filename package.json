@@ -29,7 +29,7 @@
     "postinstall": "wxt prepare"
   },
   "dependencies": {
-    "@wxt-dev/i18n": "0.2.8",
+    "@wxt-dev/i18n": "0.2.9",
     "lucide-preact": "1.52.0",
     "preact": "11.0.1"
   },
